@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577834170101",
+    "project_id": "sipentungmonitor",
+    "storage_bucket": "sipentungmonitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577834170101:android:16c47fa2889f5036bf77bc",
+        "android_client_info": {
+          "package_name": "com.zagho.sipentung"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6fEOOc-1-zej0h5zxG9KDbmm7Dfvpg8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
